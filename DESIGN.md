@@ -148,7 +148,7 @@ Content sits in a centered wrap (`min(1240px, 100% - 2 * gutter)`). Sections sta
 Hybrid. Printed things are flat with a 2px border. Physically separate paper (prints, the slip, the spread, the front panel over the prints, the seal, the primary button) gets a two-layer shadow: a tight dark contact shadow plus a wide warm-brown blur (`rgb(60–120 20–50 0 / .2–.3)`). Values live in the sidecar.
 
 ### Named Rules
-**The Loose Paper Rule.** Only loose paper tilts (prints -5° to 2°, slip 1.2°, seal -8°) and casts a shadow. Forms, grids and bands never tilt.
+**The Loose Paper Rule.** Only loose paper casts a shadow. Only the photo prints (-5° to 2°) and the seal (-8°) tilt: tilted body text looks crooked. Forms, grids and bands never tilt.
 
 ## Shapes
 
@@ -166,6 +166,9 @@ Print-paper panel, 2px black border, fields split by 2px rules. Text input is a 
 
 ### Claim stub
 Below the form behind the perforation: the live command in monospace with a red `$`, then Copy (primary) and GitHub (ghost). On phones it moves up under the album field.
+
+### Quote request
+The landing's print section: a flat order form (paper, 2px border, 2px rules) with a Narrow caps label and a value on each row, beside a ruled list of questions for the shop. Under 640px each label sits over its value.
 
 ### Develop panel
 Closes the app's spreads, built as the order form: paper, 2px border, 2px rules. One state line: "Rebuild the book first" while changes are pending, else the red "Develop the book", else the red "Download <album>.zip" when the PDF is current; then the two kinds of print shop side by side, then a muted note on the shop's spec sheet.

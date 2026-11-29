@@ -307,7 +307,7 @@
       },
       {
         "name": "The Loose Paper Rule",
-        "body": "Only loose paper tilts (prints -5° to 2°, slip 1.2°, seal -8°) and casts a shadow. Forms, grids and bands never tilt.",
+        "body": "Only loose paper casts a shadow. Only the photo prints (-5° to 2°) and the seal (-8°) tilt: tilted body text looks crooked. Forms, grids and bands never tilt.",
         "section": "elevation"
       }
     ],
