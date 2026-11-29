@@ -26,6 +26,27 @@ A heart on a photo in the iPhone Photos app keeps that photo in the book.
 
 The review images, print JPEGs, and PDF embed an sRGB profile. Photos with a usable ICC profile are converted to sRGB; untagged RGB photos keep their pixel values.
 
+## Print
+
+revela makes the files, not the book. Ask a layflat photobook lab or a digital print shop for a quote. They ask for these facts:
+
+| Field | Example |
+| --- | --- |
+| Size | 30 × 30 cm closed, 60 × 30 cm open |
+| Pages | 28 pages (14 spreads), 1 copy |
+| Binding | Layflat, folded: a photo crosses the fold with no gap |
+| Cover | Hardcover in plain linen, no photo (revela makes no cover file) |
+| Paper | Photo paper, or matte coated paper of 170 g or more |
+| Files | One JPEG per spread for a lab, `book.pdf` for a digital print shop: 300 DPI, sRGB, 3 mm bleed on the outer edges |
+| Delivery | Ship or pick up, and the date you need it |
+
+The review page shows the size and the spread count. Before you send the files, ask the shop:
+
+1. Spreads or single pages? A shop that wants single pages needs each spread cut at the fold.
+2. Is a 3 mm bleed enough? How wide is the safety margin?
+3. Do you print from RGB, or do you need a PDF/X in CMYK? With which profile?
+4. Is there a minimum order? Can I see a proof first?
+
 ## Privacy
 
 - The `sync` service is the only one with network, and it only talks to Apple. The models come in at build time, and `revela` runs without network.

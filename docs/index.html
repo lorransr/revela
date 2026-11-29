@@ -127,7 +127,7 @@
   .page-r { display: grid; grid-template-rows: 1fr 1fr; min-height: 0; }
   .page-r img { min-height: 0; }
   .slug { margin-top: 14px; font-family: var(--narrow); font-size: 14px; color: var(--ink-soft); }
-  .slip { background: var(--paper); padding: 20px 20px 18px; font-family: var(--narrow); font-size: 16px; rotate: 1.2deg;
+  .slip { background: var(--paper); padding: 20px 20px 18px; font-family: var(--narrow); font-size: 16px;
           box-shadow: 0 1px 2px rgb(0 0 0 / .16), 0 10px 24px rgb(70 45 0 / .2); }
   .slip h3 { font: inherit; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; display: flex; justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
   .slip h3 span:last-child { color: var(--red); }
@@ -156,12 +156,26 @@
   .steps code { display: inline-block; margin-top: 12px; color: var(--yellow); font-size: 14px; }
   .needs { margin-top: 56px; color: rgb(251 251 248 / .78); font-size: 16px; max-width: 70ch; }
 
+  .shop .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
+  .shop h3 { font-size: 21px; margin-top: 40px; }
+  .shop ol { padding-left: 1.4em; margin: 12px 0 0; }
+  .shop ol li { padding: 10px 0 10px 4px; border-bottom: 2px solid var(--ink); }
+  .shop ol li::marker { font-weight: 900; }
+  .quote { background: var(--paper); border: 2px solid var(--ink); }
+  .quote h3 { margin: 0; padding: 14px 20px; font: 700 14px/1 var(--narrow); text-transform: uppercase; letter-spacing: .06em; display: flex; justify-content: space-between; border-bottom: 2px solid var(--ink); }
+  .quote h3 span:last-child { color: var(--red); }
+  .quote dl { margin: 0; }
+  .quote div { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 12px 20px; border-bottom: 2px solid var(--ink); }
+  .quote dt { font: 700 14px/1.5 var(--narrow); text-transform: uppercase; letter-spacing: .06em; }
+  .quote dd { margin: 0; font-size: 16px; }
+  .quote p { padding: 12px 20px 16px; font-size: 15px; color: var(--ink-soft); }
+  .agent-s { border-top: 2px solid var(--ink); }
   .agent-s .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
   .agent-s ul { list-style: none; padding: 0; margin: 28px 0 0; border-top: 2px solid var(--ink); }
   .agent-s li { padding: 12px 0; border-bottom: 2px solid var(--ink); }
   .agent-s li b { display: block; }
   .agent-s .limit { margin-top: 18px; font-size: 15px; color: var(--ink-soft); }
-  .talk { background: var(--paper); padding: 24px 24px 20px; rotate: -.8deg; box-shadow: 0 1px 2px rgb(0 0 0 / .16), 0 14px 30px rgb(70 45 0 / .22); }
+  .talk { background: var(--paper); padding: 24px 24px 20px; box-shadow: 0 1px 2px rgb(0 0 0 / .16), 0 14px 30px rgb(70 45 0 / .22); }
   .talk .who { display: block; margin-bottom: 6px; }
   .talk .who.ag { color: var(--red); }
   .talk p + .who { margin-top: 22px; }
@@ -222,7 +236,8 @@
     .field + .field { border-left: 0; border-top: 2px solid var(--ink); }
     .field.album-f { border-bottom: 0; }
     .stub { grid-template-columns: 1fr; }
-    .rules, .facts, .agent-s .wrap { grid-template-columns: 1fr; }
+    .rules, .facts, .agent-s .wrap, .shop .wrap { grid-template-columns: 1fr; }
+    .quote div { grid-template-columns: 1fr; gap: 2px; }
     .facts li:nth-child(odd) { border-right: 0; }
     .facts li:nth-last-child(2) { border-bottom: 2px solid var(--ink); }
     .steps ol { grid-template-columns: 1fr; }
@@ -380,6 +395,46 @@
       <span lang="en">You need Docker, a terminal and an iCloud album. revela makes no photo cover: the book is made for a plain linen cover and a layflat binding at the print shop.</span>
       <span lang="pt">Você precisa de Docker, um terminal e um álbum do iCloud. O revela não faz capa com foto: o livro é feito para capa de linho lisa e encadernação layflat na gráfica.</span>
     </p>
+  </div>
+</section>
+
+<section class="shop" id="print">
+  <div class="wrap">
+    <div>
+      <h2><span lang="en">Ask a print shop for a quote.</span><span lang="pt">Peça o orçamento à gráfica.</span></h2>
+      <p class="lede"><span lang="en">revela makes the files, not the book. A layflat photobook lab or a digital print shop prints and binds it. They all ask the same few things.</span><span lang="pt">O revela faz os arquivos, não o livro. Um laboratório de álbum layflat ou uma gráfica digital imprime e encaderna. Todos pedem as mesmas poucas coisas.</span></p>
+      <h3 lang="en">Ask before you send the files</h3><h3 lang="pt">Pergunte antes de mandar os arquivos</h3>
+      <ol>
+        <li lang="en">Spreads or single pages? revela makes spreads. A shop that wants single pages needs each spread cut at the fold.</li>
+        <li lang="pt">Lâminas ou páginas simples? O revela faz lâminas. Uma gráfica que pede páginas simples precisa de cada lâmina cortada na dobra.</li>
+        <li lang="en">Is a 3 mm bleed enough? How wide is the safety margin?</li>
+        <li lang="pt">A sangria de 3 mm serve? Qual é a margem de segurança?</li>
+        <li lang="en">Do you print from RGB, or do you need a PDF/X in CMYK? With which profile?</li>
+        <li lang="pt">Vocês imprimem de RGB, ou pedem PDF/X em CMYK? Com qual perfil?</li>
+        <li lang="en">Is there a minimum order? Can I see a proof first?</li>
+        <li lang="pt">Tem tiragem mínima? Dá para ver uma prova antes?</li>
+      </ol>
+    </div>
+    <div class="quote">
+      <h3><span><span lang="en">Quote request</span><span lang="pt">Pedido de orçamento</span></span><span><span lang="en">Example</span><span lang="pt">Exemplo</span></span></h3>
+      <dl>
+        <div><dt lang="en">Size</dt><dt lang="pt">Formato</dt>
+          <dd lang="en">30 × 30 cm closed, 60 × 30 cm open</dd><dd lang="pt">30 × 30 cm fechado, 60 × 30 cm aberto</dd></div>
+        <div><dt lang="en">Pages</dt><dt lang="pt">Páginas</dt>
+          <dd lang="en">28 pages (14 spreads), 1 copy</dd><dd lang="pt">28 páginas (14 lâminas), 1 exemplar</dd></div>
+        <div><dt lang="en">Binding</dt><dt lang="pt">Encadernação</dt>
+          <dd lang="en">Layflat, folded: a photo crosses the fold with no gap</dd><dd lang="pt">Layflat com vinco: a foto atravessa a dobra sem corte</dd></div>
+        <div><dt lang="en">Cover</dt><dt lang="pt">Capa</dt>
+          <dd lang="en">Hardcover in plain linen, no photo</dd><dd lang="pt">Capa dura em linho liso, sem foto</dd></div>
+        <div><dt lang="en">Paper</dt><dt lang="pt">Papel</dt>
+          <dd lang="en">Photo paper, or matte coated paper of 170 g or more</dd><dd lang="pt">Papel fotográfico, ou couché fosco de 170 g ou mais</dd></div>
+        <div><dt lang="en">Files</dt><dt lang="pt">Arquivos</dt>
+          <dd lang="en">One JPEG per spread, 300 DPI, sRGB, 3 mm bleed on the outer edges</dd><dd lang="pt">Um JPEG por lâmina, 300 DPI, sRGB, 3 mm de sangria nas bordas externas</dd></div>
+        <div><dt lang="en">Delivery</dt><dt lang="pt">Entrega</dt>
+          <dd lang="en">Ship or pick up, and the date you need it</dd><dd lang="pt">Frete para o seu CEP ou retirada, e a data de que você precisa</dd></div>
+      </dl>
+      <p><span lang="en">The review page gives your size and spread count. For a digital print shop, send book.pdf in place of the JPEGs.</span><span lang="pt">A página de revisão mostra o seu formato e o número de lâminas. Numa gráfica digital, mande o book.pdf no lugar dos JPEGs.</span></p>
+    </div>
   </div>
 </section>
 
